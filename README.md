@@ -1,3 +1,8 @@
+<h1 align="center">⚡🤖🔥 Yo, I’m Satyam Singh Rawat 🚀💻🧠</h1>
+<h3 align="center">🛠️ Computer Science Student • 🤖 AI ML Explorer • ⚙️ Backend Builder • 📊 Data Enthusiast • 🚀 Future Innovator</h3>
+
+---
+
 # 💫 About Me:
 🛠️ Working on AI, ML, agentic AI, n8n workflows, full stack development, and problem solving<br><br>👯 Open to collaboration on AI projects, automation workflows, backend systems, and useful tech ideas<br><br>🤝 Looking for help with real world development, agentic systems, automation, and building better projects<br><br>🌱 Learning machine learning, deep learning, agentic AI, n8n workflows, DSA, backend, and full stack development<br><br>💬 Ask me about AI, ML, automation workflows, coding, fitness, discipline, and tech learning<br><br>⚡ I like building smart systems and improving myself with the same mindset
 
